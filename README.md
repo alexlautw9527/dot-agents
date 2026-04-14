@@ -27,21 +27,28 @@ npx skills add alexlautw9527/dot-agents
 
 參數詳見 [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
+### 通用
+
 | Skill | 說明 |
 |-------|------|
-| [add-admin-menu-item](./skills/add-admin-menu-item/) | 引導工程師在 meepshop 後台新增 Menu Item，涵蓋 meep-nx、meep-lerna、admin 的 menu 配置與 nginx 路由 |
-| [always-ask-user](./skills/always-ask-user/) | 在 Copilot CLI / Gemini CLI 上強制結構化 `ask_user` 呼叫 |
-| [architecture-analyzer](./skills/architecture-analyzer/) | 掃描多個 repo 產出系統架構報告，跨 repo 資料流追蹤與死碼檢查 |
-| [checkpoint-handoff](./skills/checkpoint-handoff/) | 在 context 截斷或任務切換時，建立規範化的恢復點供下一個 session 繼續 |
-| [codex-response-style](./skills/codex-response-style/) | 強制簡潔、高訊號的回應風格，無序言、無填充、不主動建議後續步驟 |
+| [always-ask-user](./skills/always-ask-user/) | 在 Copilot CLI / Gemini CLI 強制結構化 `ask_user` 呼叫 |
+| [architecture-analyzer](./skills/architecture-analyzer/) | 掃描多個 repo 產出架構報告，跨 repo dataflow tracing 與 dead code 檢查 |
+| [checkpoint-handoff](./skills/checkpoint-handoff/) | 在 context 截斷或 task 切換時，建立 checkpoint 供下一個 session resume |
+| [codex-response-style](./skills/codex-response-style/) | 減少 GPT 獨有的煩躁語氣 |
 | [component-design](./skills/component-design/) | 跨框架元件設計原則，目標讓多數元件不需 mock 就能測試 |
+| [frontend-spec](./skills/frontend-spec/) | 產出前端元件架構 spec，讓工程師或 LLM 以低認知負擔開始實作 |
+| [lottie-watermark-remover](./skills/lottie-watermark-remover/) | 移除 Lottie JSON 中的 watermark layer |
+| [react-controlled-patterns](./skills/react-controlled-patterns/) | React form 元件的 controlled / uncontrolled / hybrid pattern 指南 |
+| [react-developer](./skills/react-developer/) | React 開發架構指南，元件原則與 pattern |
+| [solo-leveling](./skills/solo-leveling/) | 識別 AI 時代值得個人學習的知識，五維度評估學習優先序 |
+
+### 專用（meepshop）
+
+| Skill | 說明 |
+|-------|------|
+| [add-admin-menu-item](./skills/add-admin-menu-item/) | 引導在 meepshop 後台新增 Menu Item，涵蓋 meep-nx、meep-lerna、admin 的 menu 配置與 nginx routing |
 | [figma-devtools-qa](./skills/figma-devtools-qa/) | 透過 Figma MCP 與 Chrome DevTools MCP 執行兩階段 design-to-code QA |
-| [frontend-spec](./skills/frontend-spec/) | 產出前端元件架構規格，讓工程師或 LLM 以低認知負擔開始實作 |
-| [gql-query-builder](./skills/gql-query-builder/) | 從 `graphql.ts` 的 type 定義組建所需的 `.gql` query/mutation |
-| [lottie-watermark-remover](./skills/lottie-watermark-remover/) | 移除 Lottie JSON 檔案中的浮水印層 |
-| [react-controlled-patterns](./skills/react-controlled-patterns/) | React 表單元件的受控、不受控與混合模式實作指南 |
-| [react-developer](./skills/react-developer/) | React 開發架構指南，元件開發原則與模式 |
-| [solo-leveling](./skills/solo-leveling/) | 識別 AI 時代值得個人學習的知識，五維度評估優先學習投資 |
+| [gql-query-builder](./skills/gql-query-builder/) | 從 `graphql.ts` type 定義組建 `.gql` query/mutation |
 
 ## 各 CLI 設定方式
 
